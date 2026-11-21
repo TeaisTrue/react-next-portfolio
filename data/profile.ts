@@ -4,7 +4,7 @@ export const profile = {
   introduction:
     "今はHTMLやPythonを学びながら、セキュリティの知識を深めています。",
   location: "京都",
-  skills: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Python"],
+  skills: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Git", "Python"],
   learningGoals: [
     "現在しようされているセキュリティのシステムを理解する",
     "自分で制作したWebサイトを公開する",
