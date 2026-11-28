@@ -6,6 +6,7 @@ import { profile } from "@/data/profile";
 import { getPosts } from "@/lib/posts";
 import { getWorks } from "@/lib/works";
 import styles from "./page.module.css";
+import { LearningNote } from "@/components/LearningNote";
 
 export default async function HomePage() {
   const works = (await getWorks()).slice(0, 2);
@@ -51,6 +52,7 @@ export default async function HomePage() {
               <PostCard key={post.id} post={post} headingLevel="h3" />
             ))}
           </div>
+          <LearningNote />
         </Container>
       </section>
     </>

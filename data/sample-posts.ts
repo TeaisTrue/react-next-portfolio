@@ -4,7 +4,7 @@ export const samplePosts: Post[] = [
   {
     id: "first-post",
     slug: "first-post",
-    title: "ポートフォリオ制作を始めました",
+    title: "ポートフォリオ作成",
     description:
       "Next.jsの雛形を起動し、これから制作するサイトの目的を整理しました。",
     content: [
